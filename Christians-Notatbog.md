@@ -8,6 +8,7 @@
 ### Noter til "Step 8 - Study Smarter"
 
 ### Forsøg at gengive en test- eller en eksamenssituation når du studerer.
+
 I en eksamenssituation er der flere elementer der skal gå op i en højere enhed, hvis du skal klare dig godt.
 * Du skal have læst alt det materiale din underviser har givet dig
 * Du skal kunne huske de opgaver du har lavet i løbet af semestret
@@ -24,4 +25,5 @@ Jo mere dine forberedelser minder om en eksamen, jo mindre vil du stresse i en r
 
 STEP 3: Gå igang med at studere - læg vægt på aktiv læring
 Passiv læring er når du læser dit undervisningsmateriale og håber på at det derved bliver lagret i din hukommelse - det er en meget ineffektiv måde at studere på, da din hjerne ikke bliver udfordret.
+
 Aktiv læring er når du tvinger din hjerne til at løse eventuelle problemer eller udfordringer med relevans til dit materiale. Du lærer bedst nye ting ved at udfordre dig selv til fordybelse: nærlæs, markér vigtige pointer og tag notater undervejs - så er du ikke bare tilskuer til en PowerPoint præsentation eller en tekst, men tager aktivt stilling til materialet.
