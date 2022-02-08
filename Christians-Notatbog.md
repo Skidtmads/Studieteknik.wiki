@@ -21,6 +21,7 @@ Forsøg at danne dig et indtryk af hvilke emner der højst sandsynligt vil optr�
 Læs dine noter igennem, og tænk over hvilke emner der blev lagt ekstra vægt på i undervisningen.
 En underviser vil altid lægge hovedvægten på de emner der optræder til eksamen - han eller hun vil jo gerne have at du og dine medstuderende består.
 Jo mere dine forberedelser minder om en eksamen, jo mindre vil du stresse i en reel eksamenssituation.
+
 STEP 3: Gå igang med at studere - læg vægt på aktiv læring
 Passiv læring er når du læser dit undervisningsmateriale og håber på at det derved bliver lagret i din hukommelse - det er en meget ineffektiv måde at studere på, da din hjerne ikke bliver udfordret.
 Aktiv læring er når du tvinger din hjerne til at løse eventuelle problemer eller udfordringer med relevans til dit materiale. Du lærer bedst nye ting ved at udfordre dig selv til fordybelse: nærlæs, markér vigtige pointer og tag notater undervejs - så er du ikke bare tilskuer til en PowerPoint præsentation eller en tekst, men tager aktivt stilling til materialet.
