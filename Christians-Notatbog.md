@@ -49,3 +49,7 @@ Få fingrene i kagedejen - arbejd med det, regn på det, test din kode og så vi
 Tager du noter i en undervisningssituation, så sørg for at få det hele med - derved kan du senere vende tilbage til dine noter, og stadig forstå hvad de handler om, da du har hele konteksten med.
 
 _**Spørg hvis du er i tvivl - spørg din underviser, dine medstuderende eller din læsegruppe.**_
+
+------------------------------------------------------------------------
+Use case diagram
+![Use Case](https://lh3.googleusercontent.com/dZQf2Ea_pfXneHQ51uxrCKS2KxFNHjKNLSZeDKTkWFU0jTTQESLFQ0f2B7UJrCoh42KnmfMnEl76FfmuQDjOBo-tnyATbn5OibEAjRL2cnN4cu297kZorUck_c-yH86uBsjNxMtRsj5Gz5lk6HKajMwrXZrOhkorQTGMugXXD-VKAKvw02gxa2HzeXNwybsmxLU8GwX3aVybyAgBNyTwCBbwTwkP_wiZOGBBxwvbTVf_8DkisH-ItjnbXQEt6rKdaRK87M1Vy8XwfZUnWU36FEGG5BNaDwbmzdk8bBFh36BnxQEeTN8WZD386IfCF12sIg6La_eFJ4vZ5-__6mTt3BKrvQ7C-qtIAPNcDzQ4eoDE9MWVDqOGFKrpIU0ufaYGyLhD87JwoMk18pZdNF5kDqpU4_O6Bqy09F_EKv7y_Xa5_OsjgCSVm9rgSYjYVCqKl0IrhDrSDvNABjrOjVx4GFTVD4gJwQKWnXNJ_Xg5EhhPwi2HdmTgODqcF_4_De5stN3zxFtV1XAx0To8Bq-7ph-dEvQ2E_w6YXzjs3_3FyXGsyiKVfTmlxYD53pFyA2A18zVAWgxS9Ly2SYU29gmBtDsEcpIM0xRgLchuR_TMToVSPEA1PRUQvzrWMdcET4H6xMs5grPft5A9r_7smSWK8WvlxvVrsY1OScG0h9zVqAWIF-mBq2twvOTdmFS0KtHZ6qOQt0HiM1NJduEpWA9HiLr=w579-h690-no?authuser=0)
